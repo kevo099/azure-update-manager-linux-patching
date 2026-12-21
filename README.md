@@ -10,6 +10,12 @@ vulnerabilities, and Resource Graph reporting with alerts.
 > [suite overview](https://github.com/kevo099/azure-enterprise-policy-baseline/blob/main/docs/SUITE.md)
 > lists the related Policy baseline and Automation runbooks.
 
+> **Runtime notice:** Microsoft support for PowerShell 7.4
+> [ended on 2026-11-10](https://learn.microsoft.com/powershell/scripting/install/powershell-support-lifecycle).
+> [`scripts/deploy-hooks.sh`](scripts/deploy-hooks.sh) still creates a 7.4 runtime for the pre- and
+> post-maintenance hooks. No run on 7.6 is recorded in this repository yet. The policies, rings, reports
+> and alerts do not use that runtime.
+
 ## What is in this repository
 
 | Path | What it does |
